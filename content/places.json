@@ -1,0 +1,47 @@
+{
+  "_about": "Where and when each scene happens, for the map in the side menu. Keys are scene headings and the bold place names that open a paragraph, copied exactly from the story. Longitudes run east from Greenwich without wrapping, so California is 238, not -122.",
+  "scenes": {
+    "The Western Hills, November 2026": { "place": "Western Hills, Beijing", "lon": 116.2, "lat": 39.95, "when": "November 2026" },
+    "California, November 2026": { "place": "Cognate Labs, California", "lon": 237.9, "lat": 37.4, "when": "November 2026, launch night" },
+    "Zhongnanhai, December 2026": { "place": "Zhongnanhai, Beijing", "lon": 116.38, "lat": 39.91, "when": "December 2026" },
+    "Sunnyvale, December 2026": { "place": "Sunnyvale, California", "lon": 237.96, "lat": 37.37, "when": "23 December 2026" },
+    "The Planning Cell, January 2027": { "place": "Academy of Military Science, Beijing", "lon": 116.25, "lat": 40.0, "when": "January 2027" },
+    "Five Capitals, February and March 2027": {
+      "place": "Moscow", "lon": 37.62, "lat": 55.75, "when": "February to March 2027",
+      "datelines": {
+        "Moscow.": { "place": "Moscow", "lon": 37.62, "lat": 55.75, "when": "February to March 2027" },
+        "Tehran.": { "place": "Tehran", "lon": 51.39, "lat": 35.69, "when": "February to March 2027" },
+        "Abu Dhabi.": { "place": "Abu Dhabi", "lon": 54.37, "lat": 24.45, "when": "February to March 2027" },
+        "Kuala Lumpur.": { "place": "Kuala Lumpur", "lon": 101.69, "lat": 3.14, "when": "February to March 2027" },
+        "Taipei.": { "place": "Taipei", "lon": 121.56, "lat": 25.03, "when": "February to March 2027" }
+      }
+    },
+    "The Western Hills, April 2027": { "place": "Western Hills, Beijing", "lon": 116.2, "lat": 39.95, "when": "April 2027 · 01:00 Beijing" },
+    "Cognate, April 2027": { "place": "Cognate Labs, California", "lon": 237.9, "lat": 37.4, "when": "April 2027 · 06:00 Pacific" },
+    "Washington, May 2027": { "place": "Washington", "lon": 282.96, "lat": 38.9, "when": "May 2027" },
+    "The National Security Commission, June 2027": { "place": "Zhongnanhai, Beijing", "lon": 116.38, "lat": 39.91, "when": "June 2027" },
+    "Sunnyvale, June 2027": { "place": "Sunnyvale, California", "lon": 237.96, "lat": 37.37, "when": "June 2027, a Saturday" },
+    "The Western Hills, July 2027, 9:20 a.m.": { "place": "Western Hills, Beijing", "lon": 116.2, "lat": 39.95, "when": "July 2027 · 09:20 Beijing" },
+    "Chiayi, the next morning, 0600": { "place": "Chiayi, Taiwan", "lon": 120.45, "lat": 23.48, "when": "Next day · 06:00 Taipei and Beijing" },
+    "Santa Clara, 3:10 a.m.": { "place": "Santa Clara, California", "lon": 238.05, "lat": 37.35, "when": "03:10 Pacific · 18:10 Beijing" },
+    "The Situation Room, 7:00 a.m.": { "place": "The White House, Washington", "lon": 282.96, "lat": 38.9, "when": "07:00 Eastern · 19:00 Beijing" },
+    "The Western Hills, 8:58 p.m.": { "place": "Western Hills, Beijing", "lon": 116.2, "lat": 39.95, "when": "20:58 Beijing" },
+    "Camp Smith, 1:31 a.m. Beijing time": {
+      "place": "Camp Smith, Hawaii", "lon": 202.1, "lat": 21.39, "when": "07:31 Hawaii · 01:31 Beijing",
+      "datelines": {
+        "Moscow.": { "place": "Moscow", "lon": 37.62, "lat": 55.75, "when": "The same night" },
+        "Abu Dhabi.": { "place": "Abu Dhabi", "lon": 54.37, "lat": 24.45, "when": "The same night" },
+        "Tehran.": { "place": "Tehran", "lon": 51.39, "lat": 35.69, "when": "The same night" },
+        "Taipei.": { "place": "Taipei", "lon": 121.56, "lat": 25.03, "when": "The same night" }
+      }
+    },
+    "4:12 a.m.": {
+      "place": "Chiayi, Taiwan", "lon": 120.45, "lat": 23.48, "when": "04:12 Taipei and Beijing",
+      "datelines": {
+        "Sunnyvale, 1:10 p.m.": { "place": "Sunnyvale, California", "lon": 237.96, "lat": 37.37, "when": "13:10 Pacific · 04:10 Beijing" },
+        "Building 4, 1:27 p.m.": { "place": "Cognate, Building 4, Sunnyvale", "lon": 237.96, "lat": 37.37, "when": "13:27 Pacific · 04:27 Beijing" },
+        "Putrajaya, 4:31 a.m.": { "place": "Putrajaya, Malaysia", "lon": 101.7, "lat": 2.93, "when": "04:31 Kuala Lumpur and Beijing" }
+      }
+    }
+  }
+}

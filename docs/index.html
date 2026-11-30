@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lateral</title>
+<meta name="description" content="Essays and fiction on AI and what it does to the rest of us.">
+<meta name="author" content="Lateral">
+<link rel="canonical" href="https://veralen.github.io/">
+<meta property="og:title" content="Lateral">
+<meta property="og:description" content="Essays and fiction on AI and what it does to the rest of us.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://veralen.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f5f1e8'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2308090b'/%3E%3C/svg%3E">
+<script>(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})()</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="home">
+<button type="button" class="theme-toggle" aria-label="Switch between light and dark"></button>
+<script>
+(() => {
+  const b = document.querySelector('.theme-toggle');
+  const root = document.documentElement;
+  const label = () => { b.textContent = root.dataset.theme === 'dark' ? 'Light' : 'Dark'; };
+  label();
+  b.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    label();
+    document.dispatchEvent(new Event('themechange'));
+  });
+})();
+</script>
+<main class="wrap">
+  <h1>Lateral</h1>
+  <p class="tagline">Essays and fiction on AI and what it does to the rest of us.</p>
+  <h2>Writing</h2>
+  <ul class="writing">
+<li>
+      <a href="abyss/">Abyss</a>
+      <p class="meta">Fiction · November 2026</p>
+      <p class="note">China concludes that American AI is about to pull away for good. A story in three parts.</p>
+    </li>
+<li>
+      <a href="https://medium.com/@firstfromreverse">Machines of the United States</a>
+      <p class="meta">Essay, on Medium · July 2026</p>
+      
+    </li>
+<li>
+      <a href="https://medium.com/@firstfromreverse/how-the-largest-ipo-in-history-quietly-became-your-problem-c7befefaea51">How the Largest IPO in history quietly became your problem.</a>
+      <p class="meta">Essay, on Medium · June 2026</p>
+      
+    </li>
+  </ul>
+</main>
+</body>
+</html>

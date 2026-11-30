@@ -1,0 +1,38 @@
+{
+  "siteTitle": "Lateral",
+  "author": "Lateral",
+  "baseUrl": "https://veralen.github.io",
+  "tagline": "Essays and fiction on AI and what it does to the rest of us.",
+  "story": {
+    "slug": "abyss",
+    "kicker": "Fiction",
+    "date": "November 2026",
+    "description": "China concludes that American AI is about to pull away for good. A story in three parts, built on what was true in November 2026.",
+    "span": "November 2026 to July 2027",
+    "hideSections": ["Afterword"],
+    "notesIntro": "The underlined passages in the story rest on things that had happened by November 2026. Selecting one opens the event behind it. They are listed here in the order the story reaches them. Where a figure comes from one outlet, or from a company's account of itself, the note says so."
+  },
+  "writing": [
+    {
+      "title": "Abyss",
+      "href": "abyss/",
+      "kind": "Fiction",
+      "date": "November 2026",
+      "note": "China concludes that American AI is about to pull away for good. A story in three parts."
+    },
+    {
+      "title": "Machines of the United States",
+      "href": "https://medium.com/@firstfromreverse",
+      "kind": "Essay, on Medium",
+      "date": "July 2026",
+      "note": ""
+    },
+    {
+      "title": "How the Largest IPO in history quietly became your problem.",
+      "href": "https://medium.com/@firstfromreverse/how-the-largest-ipo-in-history-quietly-became-your-problem-c7befefaea51",
+      "kind": "Essay, on Medium",
+      "date": "June 2026",
+      "note": ""
+    }
+  ]
+}

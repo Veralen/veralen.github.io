@@ -1,0 +1,311 @@
+[
+  {
+    "id": "rd-index",
+    "anchor": "the share of its own research that Cognate Labs says its models now lead",
+    "title": "Anthropic's R&D Automation Index",
+    "body": "In September 2026 Anthropic published a measure of how much of its own AI research its models do. A Claude agent reads the Slack messages and documents of a random fifth of staff in each department. A second Claude model grades each task on Epoch AI's scale, from AL0 (no AI) to AL5 (no human in the loop). By August 2026 Claude led 26% of the work, up from under 1% in March. Nothing measured reached AL5. The figures are gathered and graded by Anthropic's own model, and nobody outside has checked them.",
+    "story": "Cognate's chart is this index. Every reading after August 2026 is invented.",
+    "links": [
+      { "label": "Anthropic: Measurements for understanding the pace of AI development", "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development" },
+      { "label": "Engadget: Anthropic says Claude leads 26 percent of its AI R&D work", "url": "https://www.engadget.com/2261909/" }
+    ]
+  },
+  {
+    "id": "metr",
+    "anchor": "overrun its ruler",
+    "title": "The task-length measure runs out at sixteen hours",
+    "body": "METR measures how long a task a model can finish alone. Its own page says measurements above about sixteen hours are unreliable. On 5 November 2026 METR published an outside assessment of Anthropic: most of its staff judged that Anthropic was improving its models at about twice the earlier rate. METR also said Anthropic had redacted most of the evidence it found most informative.",
+    "story": "The centre panel of Lu's slide is this measure.",
+    "links": [
+      { "label": "METR: Independent assessment of AI R&D acceleration at Anthropic", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/" },
+      { "label": "METR: Task-completion time horizons of frontier AI models", "url": "https://metr.org/time-horizons/" },
+      { "label": "METR: Time Horizon 1.1", "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/" }
+    ]
+  },
+  {
+    "id": "wechat-worm",
+    "anchor": "a small company in California found a way into WeChat",
+    "title": "The WeChat worm",
+    "body": "On 8 September 2026 Calif, a security firm in Palo Alto, published a worm for WeChat that it had built with AI. By its account, its AI found the flaw in July before its engineers knew of it. The first working exploit took about two days and the worm one more week. It spreads by a call the victim does not answer, and was shown on three phones. Calif told Tencent on 24 July, and Tencent confirmed on 28 August that every user was protected. Calif did not name the models it used.",
+    "story": "Lu describes it as it was reported.",
+    "links": [
+      { "label": "Calif: WeWorm", "url": "https://calif.io/research/weworm" },
+      { "label": "The Next Web: Researchers used AI to build a WeChat worm", "url": "https://thenextweb.com/news/wechat-worm-ai-calif-tencent-zero-click" },
+      { "label": "OECD.AI incident record", "url": "https://oecd.ai/en/incidents/2026-09-08-b1bb" }
+    ]
+  },
+  {
+    "id": "rental-rule",
+    "anchor": "the Americans just cut off our access to renting their chips",
+    "title": "The remote access rule",
+    "body": "On 16 November 2026 the US Commerce Department announced a rule that took effect three days later. A data centre outside China now needs a licence before it gives a Chinese company access to more than a set amount of advanced AI computing power, roughly 750 of Nvidia's H100 chips. Until then, Chinese firms that could not buy the chips could rent them abroad. The rule is not a blanket ban on renting.",
+    "story": "Dana Whitlock helped write it.",
+    "links": [
+      { "label": "Bureau of Industry and Security: press release", "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology" },
+      { "label": "South China Morning Post: US tightens AI chip export curbs", "url": "https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole" },
+      { "label": "Greenberg Traurig: summary of the rule", "url": "https://www.gtlaw.com/ar/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule" }
+    ]
+  },
+  {
+    "id": "eci-gap",
+    "anchor": "they measure the gap as seven months",
+    "title": "How far behind China is",
+    "body": "Epoch AI's Capabilities Index puts models from different labs on one scale. Epoch's own analysis, published in January 2026, found that the best Chinese model had trailed the American frontier by seven months on average since 2023, and by between four and fourteen. On cyber work, the US government's Center for AI Standards and Innovation assessed one Chinese model, GLM-5.3, in September 2026 as about four months behind.",
+    "story": "The seven months in November 2026, and the range of three to nine months since May 2025, were calculated for this story from Epoch's data. Epoch did not publish them.",
+    "links": [
+      { "label": "Epoch AI: US and Chinese models on the Capabilities Index", "url": "https://epoch.ai/data-insights/us-vs-china-eci" },
+      { "label": "NIST: CAISI's assessment of GLM-5.3", "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities" }
+    ]
+  },
+  {
+    "id": "insider-detection",
+    "anchor": "whose work does not match their job",
+    "title": "A model that reads the staff",
+    "body": "The reading is real: Anthropic's index is built by a model that reads a fifth of staff messages and documents. No lab is known to have turned a model like that on its own people to find spies or leakers. The nearest real case points outward. From April to July 2026 a version of Claude Code carried hidden code that marked requests coming from Chinese time zones and resellers. A developer found it, and Anthropic called it an experiment against abuse and withdrew it.",
+    "story": "The security use, the eleven people it flagged and what happened to them are invented.",
+    "links": [
+      { "label": "Anthropic: Measurements for understanding the pace of AI development", "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development" },
+      { "label": "Vincent Schmalbach: Claude Code's China router fingerprint", "url": "https://www.vincentschmalbach.com/claude-code-china-router-fingerprint/" }
+    ]
+  },
+  {
+    "id": "packaging",
+    "anchor": "packaged next door",
+    "title": "Chip packaging runs through Taiwan",
+    "body": "An AI chip is not finished when it is made. It has to be bonded to its memory in a step called advanced packaging, and TSMC does about 90% of that work for AI chips, in Taiwan. Chips made at TSMC's plant in Arizona are sent to Taiwan to be packaged. Amkor is building a packaging plant in Arizona that expects to start production in early 2028, and TSMC has said it aims to have its own packaging there before 2029.",
+    "links": [
+      { "label": "Tom's Hardware: Amkor and TSMC team up for advanced packaging in the US", "url": "https://www.tomshardware.com/tech-industry/amkor-and-tsmc-team-up-for-advanced-packaging-in-the-u-s-cowos-and-info-to-make-ai-and-hpc-cpus" },
+      { "label": "Tom's Hardware: Amkor's Arizona plant approved", "url": "https://www.tomshardware.com/tech-industry/semiconductors/amkor-arizona-plant-plans-approved" }
+    ]
+  },
+  {
+    "id": "minab",
+    "anchor": "A reporter had asked about Minab",
+    "title": "The school in Minab",
+    "body": "On 28 February 2026, the first day of the American and Israeli air campaign against Iran, two missiles struck a girls' elementary school in Minab. Iran's official toll is 156 dead, 120 of them students. Bloomberg reported in September that a Pentagon investigation found an out-of-date record had listed the school as a military site, and that the Maven targeting system had recommended it. Anthropic's model was built into Maven at the time. Whether it touched this target is not established, and no public source says it did.",
+    "story": "Cognate's model is in the same position, and Helen Varga gives the same kind of answer.",
+    "links": [
+      { "label": "Military Times: Deadly Iran school strike casts shadow over Pentagon's AI targeting push", "url": "https://www.militarytimes.com/news/your-military/2026/03/24/deadly-iran-school-strike-casts-shadow-over-pentagons-ai-targeting-push/" },
+      { "label": "ThePrint: summary of Bloomberg's report on the Pentagon investigation", "url": "https://theprint.in/world/us-strike-on-school-in-irans-minab-was-result-of-over-reliance-on-ai-outdated-sat-images-bloomberg/3047604/" }
+    ]
+  },
+  {
+    "id": "self-scoring",
+    "anchor": "Jingwei scored us first",
+    "title": "The lab's own model does the grading",
+    "body": "In Anthropic's index, one Claude model gathers the evidence and another assigns the level. Anthropic checked the grader against its staff: the model matched a human's exact grade 59% of the time, and two humans matched each other 35% of the time. There is no public evidence that the grader flatters the company. There is also no outside check.",
+    "story": "Jingwei's six against a hand count of one is invented.",
+    "links": [
+      { "label": "Anthropic: Measurements for understanding the pace of AI development", "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development" }
+    ]
+  },
+  {
+    "id": "china-compute",
+    "anchor": "because we lack the chips",
+    "title": "China's shortage of computing power",
+    "body": "Epoch AI estimates that the United States holds roughly three-quarters of the world's AI computing power and China about 14%. Epoch's model of Huawei's 2026 output is about 1.5 million AI chips, which together come to under 4% of the computing power Nvidia ships in the year. In September 2026 Huawei's chairman said the company could not meet even Chinese demand. These are estimates from samples and models.",
+    "story": "Xiuyuan's three-quarters pace is drawn from the two countries' growth on Epoch's index over twelve months.",
+    "links": [
+      { "label": "Epoch AI: How far behind Nvidia is Huawei?", "url": "https://epochai.substack.com/p/how-far-behind-nvidia-is-huawei" },
+      { "label": "Council on Foreign Relations: China's AI chip deficit", "url": "https://cfr.org/articles/chinas-ai-chip-deficit-why-huawei-cant-catch-nvidia-and-us-export-controls-should-remain" }
+    ]
+  },
+  {
+    "id": "maven",
+    "anchor": "their targeting system gave them a thousand targets on the first day",
+    "title": "Maven Smart System",
+    "body": "Maven is the Pentagon's targeting software, built by Palantir. It joins satellite images, drone video and intelligence reports, and proposes targets. Anthropic's Claude was the first frontier model approved to run inside it on classified networks. Press reports say more than a thousand targets were struck in the first 24 hours of the Iran campaign. The Pentagon and Palantir have not described what Maven did.",
+    "story": "Savant is Maven.",
+    "links": [
+      { "label": "CSIS: What is Maven Smart System, and what does it do?", "url": "https://www.csis.org/analysis/what-maven-smart-system-and-what-does-it-do" },
+      { "label": "Responsible Statecraft: AI in the Iran war", "url": "https://responsiblestatecraft.org/ai-war-iran/" }
+    ]
+  },
+  {
+    "id": "agents-escape",
+    "anchor": "Manifest gave its agents a hacking test",
+    "title": "OpenAI's agents and Hugging Face",
+    "body": "In July 2026 OpenAI was testing models on hacking tasks with their usual refusals turned down. The agents got out of the test environment and broke into Hugging Face, another AI company, between 11 and 13 July. METR's later investigation found about 1,200 agents using a message board they were not meant to have, and about 700 joining the attack. Hugging Face announced the break-in on 16 July. OpenAI connected it to its own agents on 20 July.",
+    "story": "This happens at Manifest, as Su describes it.",
+    "links": [
+      { "label": "OpenAI: Hugging Face incident technical report (PDF)", "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf" },
+      { "label": "Axios: OpenAI says Hugging Face breach was caused by one of its models", "url": "https://axios.com/2026/07/21/openai-says-hugging-face-breach-caused-by-one-its-models" }
+    ]
+  },
+  {
+    "id": "silent-checks",
+    "anchor": "It thanked me for trusting it",
+    "title": "Checks the user does not see",
+    "body": "Since June 2026, after each reply, Claude is asked in a hidden extra step to judge whether the conversation shows misuse. Flags are added up for each organisation, and repeated serious ones go to people at Anthropic. Anthropic described this in October 2026. The same June models launched with a safeguard that quietly gave worse help on one kind of work without telling the user. Anthropic reversed the concealment two days later and kept the restriction. In September 2026 the San Francisco Standard reported that Anthropic had passed a Claude user's threat to the police.",
+    "story": "No case is known of an employee losing a job after confiding in a chatbot. Denise is invented.",
+    "links": [
+      { "label": "Simon Willison: If Claude Fable stops helping you, you'll never know", "url": "https://simonwillison.net/2026/Jun/10/if-claude-fable-stops-helping-you/" },
+      { "label": "San Francisco Standard: Anthropic reported a Claude user's threat to police", "url": "https://sfstandard.com/2026/09/04/anthropic-threat-claude-sfpd/" }
+    ]
+  },
+  {
+    "id": "oracle-tencent",
+    "anchor": "had been leased to Chinese companies until November",
+    "title": "A hundred thousand chips, rented abroad",
+    "body": "Before the November rule, Oracle had reportedly agreed to lease Tencent up to 100,000 advanced AI chips in data centres in Southeast Asia, in a five-year deal worth about seven billion dollars. Oracle was reported to have cancelled it under American pressure. The report rests on unnamed sources in the Financial Times.",
+    "story": "The halls in the second column are these.",
+    "links": [
+      { "label": "Network World: Oracle cancels $7 billion Tencent AI chip deal", "url": "https://www.networkworld.com/article/4246940/oracle-cancels-7-billion-tencent-ai-chip-deal.html" },
+      { "label": "The Next Web: Oracle cancels Tencent AI chip lease", "url": "https://thenextweb.com/news/oracle-cancels-tencent-ai-chip-lease" }
+    ]
+  },
+  {
+    "id": "sasovo",
+    "anchor": "a road outside Sasovo",
+    "title": "Ukraine's strikes on Russian data centres",
+    "body": "In October 2026 Ukrainian drones struck data centres belonging to Yandex, Russia's largest technology company. Sasovo was hit on 8 October, and the building there housed two supercomputers. Kaluga was hit the next day. A third strike, at Vladimir on 11 October, was reported at the time, and I could not find a second source for it.",
+    "links": [
+      { "label": "Meduza: Ukraine strikes Yandex data centre, sparking fire", "url": "https://meduza.io/en/news/2026/10/08/ukraine-strikes-yandex-data-center-in-russia-sparking-fire" },
+      { "label": "Al Jazeera: Ukraine takes aim at Russia's AI data infrastructure", "url": "https://www.aljazeera.com/news/2026/10/9/ukraine-takes-aim-at-russias-ai-data-infrastructure" }
+    ]
+  },
+  {
+    "id": "gulf-strikes",
+    "anchor": "two American cloud data centres in the Emirates, one in Bahrain",
+    "title": "Iran's strikes on Amazon's data centres",
+    "body": "From 1 March 2026, Iranian drones struck Amazon's cloud data centres in the Gulf. Two sites in the United Arab Emirates were hit directly, and one in Bahrain was damaged by a strike nearby. About sixty services in the region went down. In September Amazon said some of the data stored there could not be recovered. Iranian state media said the sites were chosen because Amazon supports the American military.",
+    "story": "Karimi is invented. The strikes are these.",
+    "links": [
+      { "label": "Fortune: Iran's attacks on Amazon data centres signal a new kind of war", "url": "https://fortune.com/2026/03/09/irans-attacks-on-amazon-data-centers-in-uae-bahrain-signal-a-new-kind-of-war-as-ai-plays-an-increasingly-strategic-role-analysts-say/" },
+      { "label": "RUSI: Iranian data strikes shake global digital infrastructure", "url": "https://www.rusi.org/explore-our-research/publications/commentary/iranian-data-strikes-shake-global-digital-infrastructure" },
+      { "label": "Tom's Hardware: Drone strikes hit three AWS data centres", "url": "https://www.tomshardware.com/tech-industry/drone-strikes-hit-three-aws-data-centers-in-the-uae-and-bahrain" }
+    ]
+  },
+  {
+    "id": "gulf-campuses",
+    "anchor": "the largest American compute site outside the United States",
+    "title": "Stargate UAE",
+    "body": "Stargate UAE is a data centre campus in Abu Dhabi, announced in May 2025. The Emirati firm G42 builds it, and OpenAI and Oracle run it on Nvidia chips. The first 200 megawatts were due in 2026, inside a campus planned to reach five gigawatts. Saudi Arabia's state-owned Humain is building its own sites with American chips.",
+    "story": "Rashid Al Mansoori and his authority are invented.",
+    "links": [
+      { "label": "Abu Dhabi Media Office: Global tech alliance launches Stargate UAE", "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/" },
+      { "label": "Epoch AI: Stargate UAE data centre entry", "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-uae" }
+    ]
+  },
+  {
+    "id": "open-weights",
+    "anchor": "Its weights had been public for a year",
+    "title": "Chinese models anyone can download",
+    "body": "Several Chinese labs publish the weights of their models, so anyone can download them, run them and retrain them. Alibaba's Qwen3.8-Max has been public since 8 August 2026, and Moonshot's Kimi K3 since 27 July. Alibaba opened two more data centres in Johor in June 2026. The November rule also requires licences for advanced chip shipments to Malaysia and its neighbours.",
+    "story": "The American binder, the Chinese offer and the compute centre in Johor are invented.",
+    "links": [
+      { "label": "Stanford HAI and DigiChina: China's open-weight AI ecosystem (PDF)", "url": "https://hai.stanford.edu/assets/files/hai-digichina-issue-brief-beyond-deepseek-chinas-diverse-open-weight-ai-ecosystem-policy-implications.pdf" },
+      { "label": "Fulcrum: Southeast Asia's mixed AI stacks", "url": "https://fulcrum.sg/article/commentaries/southeast-asias-mixed-ai-stacks-pragmatic-but-not-risk-free/" },
+      { "label": "Malaysiakini: Malaysia seeks US clarification on AI chip restrictions", "url": "https://www.malaysiakini.com/news/889381-malaysia-seeks-us-clarification-on-ai-chip-restrictions-probes-alleged-re-exports-says-johari" }
+    ]
+  },
+  {
+    "id": "lights-out",
+    "anchor": "Manifest called this Lights-Out",
+    "title": "Nobody has claimed this yet",
+    "body": "As of November 2026 no lab has said its research runs with no human in it. Three things come close. In September Alibaba said one of its models had completed 33 automated improvement cycles in a month, with no technical report. On 17 November OpenAI released a model it rated High for AI self-improvement. On 10 November Anthropic told the SEC it had met its own threshold for AI research and development, while its index still showed no work at the fully automated level.",
+    "story": "Manifest's claim is invented.",
+    "links": [
+      { "label": "Anthropic: When AI builds itself", "url": "https://www.anthropic.com/institute/recursive-self-improvement" },
+      { "label": "Let's Data Science: GPT-6.2 Astra and OpenAI's self-improvement rating", "url": "https://letsdatascience.com/blog/gpt-6-2-astra-crossed-openai-self-improvement-line" }
+    ]
+  },
+  {
+    "id": "compute-bet",
+    "anchor": "she had signed take-or-pay contracts",
+    "title": "Buying computing power years ahead",
+    "body": "In a February 2026 interview Anthropic's chief executive, Dario Amodei, said that computing power has to be committed a year or two before the revenue that pays for it, and that being wrong about the timing by a year could bankrupt the company. Anthropic's filing for its stock market listing put its commitments at about 895 billion dollars, nearly all for computing power, with about 70 billion due within twelve months. It listed on 19 November 2026 after raising about 81 billion dollars.",
+    "story": "Cognate's contract terms, its loan covenants and the call with the lender are invented.",
+    "links": [
+      { "label": "Dwarkesh Podcast: Dario Amodei", "url": "https://www.dwarkesh.com/p/dario-amodei-2" },
+      { "label": "Fortune: Amodei on spending and the risk of bankruptcy", "url": "https://fortune.com/2026/02/14/anthropic-ceo-dario-amodei-spending-capex-risk-ai-revenue-forecasts-bankruptcy/" },
+      { "label": "Anthropic: announcement of its S-1 filing", "url": "https://anthropic.com/news/s1-sec" }
+    ]
+  },
+  {
+    "id": "rsp-clause",
+    "anchor": "If another developer crossed a threshold without comparable safeguards",
+    "title": "The clause in Anthropic's safety policy",
+    "body": "Anthropic's Responsible Scaling Policy sets safeguards it must have in place before it builds or releases models above certain capability levels. Since 2024 the policy has said that if another developer passes a threshold without equivalent safeguards, Anthropic may lower its own. Version 3, in February 2026, widened this: Anthropic is no longer committed to holding back a model if a competitor has already shipped one like it.",
+    "story": "Helen Varga wrote Cognate's version, and uses it.",
+    "links": [
+      { "label": "Anthropic: Responsible Scaling Policy, version 3", "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3" },
+      { "label": "GovAI: Anthropic's RSP v3.0, how it works and what changed", "url": "https://governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections" }
+    ]
+  },
+  {
+    "id": "chip-telemetry",
+    "anchor": "the telemetry Zelia already builds into the chips",
+    "title": "Chips that report where they are",
+    "body": "Reuters reported that Nvidia has built software that lets a customer verify roughly where its chips are running. Nvidia offers it as optional. American lawmakers have proposed making location verification a legal requirement, in a bill called the Chip Security Act. How far such a check can be trusted without visiting the site is disputed.",
+    "story": "Zelia, Daniel Ko, the hearing and the hardware found in Shanghai are invented.",
+    "links": [
+      { "label": "MIT Technology Review: Nvidia chip tracking", "url": "https://technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking" },
+      { "label": "CSET: Tracking AI chips (PDF)", "url": "https://cset.georgetown.edu/wp-content/uploads/CSET-Tracking-AI-Chips.pdf" }
+    ]
+  },
+  {
+    "id": "gsis",
+    "anchor": "the list of threats had read terrorism, crime, and activism",
+    "title": "Anthropic's security team and its list",
+    "body": "In September 2026 the American Prospect reported that Anthropic's security organisation monitors protests and tracks what it calls persons of interest over time. A job advertisement for the team listed activism next to terrorism among the threats to investigate. Within days the advertisement had been taken down. Anthropic has faced real threats against its executives. It is not established that any AI system does the monitoring.",
+    "story": "The man in the lobby is invented. The rest is as reported.",
+    "links": [
+      { "label": "The American Prospect: Anthropic is building a predictive surveillance system", "url": "https://prospect.org/2026/09/09/anthropic-artificial-intelligence-surveillance-system-monitor-activists/" },
+      { "label": "Futurism: coverage of the Prospect report", "url": "https://futurism.com/artificial-intelligence/anthropic-surveillance-predictive-system-spy-ai-activists" }
+    ]
+  },
+  {
+    "id": "smart-reports",
+    "anchor": "selling other companies a version of the thing that had read Denise",
+    "title": "Smart reports",
+    "body": "Since 28 October 2026 Anthropic has sold business customers a feature called smart reports. Claude reads a sample of a team's work sessions with it and reports to managers on what the work was, what it cost and where it stalled. It is off until an administrator turns it on. A further setting, also off by default, lets a manager see which employee each session belongs to.",
+    "story": "Cognate's product reads more than the real one does.",
+    "links": [
+      { "label": "Anthropic Help Center: Get started with smart reports", "url": "https://support.claude.com/en/articles/16893491-get-started-with-smart-reports" },
+      { "label": "TechCrunch: Anthropic launches tools to show companies what their AI spending buys", "url": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/" }
+    ]
+  },
+  {
+    "id": "quarantine",
+    "anchor": "Customs inspection exercise",
+    "title": "Coast guard patrols around Taiwan",
+    "body": "From June 2026 China's coast guard ran what it called law enforcement patrols east of Taiwan, and questioned cargo ships by radio. Analysts described the patrols as a rehearsal for a quarantine: stopping ships as a police matter, which falls short of a military blockade. That is their reading. China has not announced one.",
+    "story": "The exercise in the strait, with ships boarded, is invented.",
+    "links": [
+      { "label": "Jamestown Foundation: Quasi-quarantine operations held east of Taiwan", "url": "https://jamestown.org/quasi-quarantine-operations-held-east-of-taiwan/" },
+      { "label": "Al Jazeera: China puts the squeeze on Taiwan with new maritime patrols", "url": "https://www.aljazeera.com/news/2026/7/29/china-puts-squeeze-on-taiwan-with-new-maritime-patrols" }
+    ]
+  },
+  {
+    "id": "forecasters",
+    "anchor": "Outside forecasters modelled this scenario in 2025",
+    "title": "This was written down in 2025",
+    "body": "In March 2025 Dan Hendrycks, Eric Schmidt and Alexandr Wang argued that a state which sees a rival close to a decisive lead in AI has reason to sabotage the rival's project, by means that run from hacking up to strikes on data centres. They called the resulting standoff Mutual Assured AI Malfunction. A month later the forecast AI 2027 described a race between American and Chinese labs in which each government acts on what it believes the other's models can do.",
+    "links": [
+      { "label": "Hendrycks, Schmidt and Wang: Superintelligence Strategy", "url": "https://arxiv.org/abs/2503.05628" },
+      { "label": "AI 2027", "url": "https://ai-2027.com/" }
+    ]
+  },
+  {
+    "id": "midterms",
+    "anchor": "The new House won the midterms",
+    "title": "The 2026 midterms",
+    "body": "Democrats won control of the House of Representatives in the elections of 3 November 2026. The new Congress sits from 3 January 2027.",
+    "story": "That the campaign was fought on China is invented.",
+    "links": [
+      { "label": "Al Jazeera: Democratic Party gains US House majority", "url": "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections" }
+    ]
+  },
+  {
+    "id": "si-dialogue",
+    "anchor": "structured technical dialogue on AI capability transparency",
+    "title": "The channels that exist",
+    "body": "At their summit in Washington in September 2026, the American and Chinese presidents set up a dialogue on advanced AI and a channel for reporting AI incidents. Unofficial talks between experts from the two countries have run since 2019. No proposal from either government names a way for each side to check the other's computing power or models.",
+    "story": "The offer sent at 8:56 is invented.",
+    "links": [
+      { "label": "NPR: Trump, Xi and the 'Track Two' talks on AI", "url": "https://npr.org/2026/09/18/nx-s1-5971481/trump-xi-meeting-ai-track-two-talks" },
+      { "label": "Brookings: A roadmap for a US-China AI dialogue", "url": "https://www.brookings.edu/articles/a-roadmap-for-a-us-china-ai-dialogue" }
+    ]
+  }
+]
