@@ -177,7 +177,8 @@ const head = ({ title, description, path, depth }) => `<!doctype html>
 <meta property="og:type" content="article">
 <meta property="og:url" content="${cfg.baseUrl}/${path}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f5f1e8'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2308090b'/%3E%3C/svg%3E">
-${THEME_SCRIPT}
+${THEME_SCRIPT}${cfg.goatcounter ? `
+<script data-goatcounter="${esc(cfg.goatcounter)}" async src="https://gc.zgo.at/count.js"></script>` : ''}
 <link rel="stylesheet" href="${'../'.repeat(depth)}assets/style.css">
 </head>`;
 
@@ -250,6 +251,18 @@ const tint = (panel, from) => {
   const cs = getComputedStyle(from.closest('.part') || document.documentElement);
   for (const v of ['--bg', '--ink', '--quiet', '--rule', '--accent']) panel.style.setProperty(v, cs.getPropertyValue(v));
 };
+// Counts how far readers get: one event the first time a visit reaches each part and
+// the end, and one per note opened. No cookies; nothing is sent if the counter is blocked.
+const track = name => {
+  const key = 'counted:' + name;
+  try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, '1'); } catch (e) {}
+  let tries = 0;
+  const send = () => {
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true });
+    else if (tries++ < 10) setTimeout(send, 1000);
+  };
+  send();
+};
 (() => {
   const side = document.getElementById('side');
   const toggle = document.querySelector('.side-toggle');
@@ -278,6 +291,9 @@ const tint = (panel, from) => {
   let current = null;
   const show = el => {
     current = el;
+    const part = el.closest('.part');
+    if (part && /^part-(two|three)$/.test(part.id)) track('abyss: reached ' + part.id.replace('-', ' '));
+    if (part && part.classList.contains('apparatus')) track('abyss: reached the end');
     tint(side, el);
     document.querySelectorAll('.side-toggle, .theme-toggle').forEach(b => tint(b, el));
     const placed = Boolean(el.dataset.lon);
@@ -353,6 +369,7 @@ const tint = (panel, from) => {
       clear();
       ref.classList.add('current');
       tint(pane, ref);
+      track('abyss: note ' + ref.dataset.note);
       body.innerHTML = note.innerHTML;
       from = ref;
       pane.hidden = false;

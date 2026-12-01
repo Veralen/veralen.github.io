@@ -2,6 +2,7 @@
   "siteTitle": "Lateral",
   "author": "Lateral",
   "baseUrl": "https://veralen.github.io",
+  "goatcounter": "https://lateral.goatcounter.com/count",
   "tagline": "Essays and fiction on AI and what it does to the rest of us.",
   "story": {
     "slug": "abyss",
